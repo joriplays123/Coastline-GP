@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Chakra Petch", system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  html, body, #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #050b14;
+    color: #f2f7fb;
+    font-family: var(--font-sans);
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Motorsport range input styling */
+input[type="range"].cgp-range {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 6px;
+  border-radius: 3px;
+  background: rgba(255, 255, 255, 0.14);
+  outline: none;
+}
+
+input[type="range"].cgp-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 16px;
+  height: 16px;
+  border-radius: 2px;
+  background: #22e3d2;
+  border: 2px solid #04131c;
+  cursor: pointer;
+}
+
+/* Custom thin scrollbar for garage/catalog rails */
+.cgp-scroll::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+.cgp-scroll::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.04);
+}
+.cgp-scroll::-webkit-scrollbar-thumb {
+  background: rgba(34, 227, 210, 0.34);
+  border-radius: 2px;
+}
+
+/* Nitro radial edge pulse */
+@keyframes nitroPulse {
+  0%, 100% { opacity: 0.72; }
+  50% { opacity: 1; }
+}
+
+.nitro-vignette {
+  background: radial-gradient(circle at center, transparent 54%, rgba(34, 227, 210, 0.16) 86%, rgba(34, 227, 210, 0.34) 100%);
+  animation: nitroPulse 0.45s ease-in-out infinite;
+}

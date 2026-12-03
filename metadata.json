@@ -1,0 +1,6 @@
+{
+  "name": "Coastline GP",
+  "description": "High-speed arcade motorsport across four 3D circuits with 12 customizable vehicles, interactive showroom, ghost time trials, and live multiplayer rooms.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
